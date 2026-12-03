@@ -2,8 +2,8 @@
 name = "sigmaos_anything_as_a_service"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
-description = "SigmaOS anything-as-a-service component inspired by Linux Mint / Omarchy / Arch Linux."
+license = "GPL-3.0-or-later"
+description = "SigmaOS anything-as-a-service component SigmaOS-native component"
 
 [lib]
 name = "sigmaos_anything_as_a_service"
