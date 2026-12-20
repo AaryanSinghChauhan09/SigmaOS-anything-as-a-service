@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-anything-as-a-service` · Version `0.1.0` · Kind `compiler_toolchain` · Category `Compilers`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
