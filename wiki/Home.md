@@ -4,7 +4,7 @@ Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions.
 
 ## Overview
 
-`SigmaOS-anything-as-a-service` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-anything-as-a-service` — Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
