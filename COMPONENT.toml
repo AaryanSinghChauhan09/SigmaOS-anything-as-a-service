@@ -7,7 +7,7 @@ description = "Lifecycle state machine (idle -> running -> stopped) with fail-fa
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-anything-as-a-service"]
 depends_on = []
 
 [maturity]
