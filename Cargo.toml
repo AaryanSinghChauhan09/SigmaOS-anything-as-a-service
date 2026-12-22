@@ -3,7 +3,7 @@ name = "sigmaos_anything_as_a_service"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS anything-as-a-service component SigmaOS-native component"
+description = "Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions"
 
 [lib]
 name = "sigmaos_anything_as_a_service"
