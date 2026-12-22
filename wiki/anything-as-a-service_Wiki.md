@@ -4,7 +4,7 @@ Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-anything-as-a-service`
 - **Maturity:** Implemented
 - **Language:** rust
 
