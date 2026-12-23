@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
