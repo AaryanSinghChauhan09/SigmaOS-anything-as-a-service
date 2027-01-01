@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions
- Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions
+ SigmaOS component: Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
