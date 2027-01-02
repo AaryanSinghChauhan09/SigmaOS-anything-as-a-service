@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [anything-as-a-service_Wiki](anything-as-a-service_Wiki.md) — SigmaOS-anything-as-a-service Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-anything-as-a-service — Development Plan
 
 ## Fleet
 
