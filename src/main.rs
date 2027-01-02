@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-anything-as-a-service — service supervisor CLI.
 //!
 //! Commands: start <name> <command...> | stop <name> | status <name> | list | restart <name> <command...>
